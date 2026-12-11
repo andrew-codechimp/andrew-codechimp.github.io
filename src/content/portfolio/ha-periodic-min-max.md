@@ -4,7 +4,7 @@ description: ''
 appImg: 'ha-periodic-min-max.png'
 storeUrl: 'https://github.com/andrew-codechimp/HA-Periodic-Min-Max'
 storeText: 'View on GitHub'
-installUrl: 'https://my.home-assistant.io/redirect/hacs_repository/?owner=andrew-codechimp&repository=HA-Periodic-Min-Max&category=Integration'
+installUrl: 'https://my.home-assistant.io/redirect/marketplace_repository/?owner=andrew-codechimp&repository=HA-Periodic-Min-Max&category=Integration'
 installText: 'Install'
 category: 'ha-integrations'
 order: 4

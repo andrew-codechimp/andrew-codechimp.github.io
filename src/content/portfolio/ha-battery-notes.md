@@ -4,7 +4,7 @@ description: ''
 appImg: 'ha-battery-notes.png'
 storeUrl: 'https://github.com/andrew-codechimp/HA-Battery-Notes'
 storeText: 'View on GitHub'
-installUrl: 'https://my.home-assistant.io/redirect/hacs_repository/?owner=andrew-codechimp&repository=HA-Battery-Notes&category=Integration'
+installUrl: 'https://my.home-assistant.io/redirect/marketplace_repository/?owner=andrew-codechimp&repository=HA-Battery-Notes&category=Integration'
 installText: 'Install'
 category: 'ha-integrations'
 order: 1

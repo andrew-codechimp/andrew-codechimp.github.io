@@ -4,7 +4,7 @@ description: ''
 appImg: 'ha-wasp-in-a-box.png'
 storeUrl: 'https://github.com/andrew-codechimp/HA-Wasp-In-A-Box'
 storeText: 'View on GitHub'
-installUrl: 'https://my.home-assistant.io/redirect/hacs_repository/?owner=andrew-codechimp&repository=HA-Wasp-In-A-Box&category=Integration'
+installUrl: 'https://my.home-assistant.io/redirect/marketplace_repository/?owner=andrew-codechimp&repository=HA-Wasp-In-A-Box&category=Integration'
 installText: 'Install'
 category: 'ha-integrations'
 order: 9

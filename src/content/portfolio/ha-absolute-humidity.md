@@ -4,7 +4,7 @@ description: ''
 appImg: 'ha-absolute-humidity.png'
 storeUrl: 'https://github.com/andrew-codechimp/HA-Absolute-Humidity'
 storeText: 'View on GitHub'
-installUrl: 'https://my.home-assistant.io/redirect/hacs_repository/?owner=andrew-codechimp&repository=HA-Absolute-Humidity&category=Integration'
+installUrl: 'https://my.home-assistant.io/redirect/marketplace_repository/?owner=andrew-codechimp&repository=HA-Absolute-Humidity&category=Integration'
 installText: 'Install'
 category: 'ha-integrations'
 order: 5
