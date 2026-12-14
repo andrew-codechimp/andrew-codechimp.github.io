@@ -1,0 +1,76 @@
+---
+title: 'Maintenance Mode for Automations'
+description: 'How to easily pause automations in Home Assistant.'
+pubDate: '2026-12-14'
+categories: ['Home Automation']
+---
+
+Automations are great for 99% of the time, but sometimes they just get in the way for that very occasional reason. 
+Example being when I'm doing maintenance and really don't want the lights turning off on me because I'm under a sink with a spanner.
+
+For this I built a maintenance section to override those automations when I need to, but for those who read my previous blog post 
+[Ways with Labels](/blog/2026-10-14-ways-with-labels/) you know it wasn't going to be a static list. Here's how I did it.
+
+This relies on two popular Marketplace components.
+- [Auto-Entities](https://github.com/Lint-Free-Technology/lovelace-auto-entities) - I use the more modern fork which is better maintained.
+- [Spook](https://github.com/frenck/spook) - Must be version 6 or later which introduced the card feature for automation tiles.
+
+Once you have those installed, there's a few steps to get this working.
+
+# Create your label
+
+I called mine Maintenance Switches but call it what you want, just change the yaml below to match.
+
+# Label your automations
+
+Add the label you created to all the automations you want on the maintenance mode list (light and fan ones are what I choose).
+
+Search and bulk select within automations is your friend here as it allows you to add a label to multiple things at once.
+
+# Create your dashboard card
+
+The dashboard card will automatically create a list of tile cards of the automations you have labelled with Spooks automation feature applied, 
+which allows you to pause an automation. Whenever you have a new automation you want to add to this list just add the label to 
+the automation and it will appear.
+
+Note the label is slugified to `maintenance_switches` so if you created a different label name make sure it's lower case and underscored 
+rather than spaces.
+
+```yaml
+type: custom:auto-entities
+card:
+  type: grid
+  columns: 1
+  square: false
+card_param: cards
+filter:
+  include:
+    - domain: automation
+      label:
+        active_choice: label
+        label: maintenance_switches
+      options:
+        type: tile
+        vertical: false
+        features_position: bottom
+        features:
+          - type: custom:spook-automation-actions-feature
+            durations:
+              - '01:00:00'
+              - '04:00:00'
+              - '24:00:00'
+      sort:
+        method: name
+  exclude: []
+```
+
+Your dashboard should now have a list like this, where you can pause each automation for a period of time (customisable in the yaml above), or 
+tap on the yellow automation icon to turn it on or off entirely.
+
+![Automation List](../../assets/blog/2026-12-14-automation-switches/automation-list.png)
+
+# Going further
+
+This is a very simple but handy to have dashboard card lurking for when you need it. But you could create a whole dashboard of other common tasks 
+whether for turning things on or off, or viewing states of things you like to keep an eye on.  Using labels and auto-entities for this keeps maintaining 
+this dashboard to a minimum.
